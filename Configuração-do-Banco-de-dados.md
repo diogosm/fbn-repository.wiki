@@ -6,7 +6,7 @@
 
 `sudo -i -u postgres`
 
-### Dentro do terminal postgres:
+### Dentro do banco postgres crie o usuário (ou siga o próximo passo para fazer no modo interativo):
 
 `psql`
 

@@ -8,8 +8,10 @@ Instalação do postgres server
 
 Dentro do terminal postgres:
 
+`psql`
+
 `CREATE USER dspace_user;`
 
 `ALTER USER dspace_user WITH SUPERUSER;`
 
-`ALTER USER dspace_user WITH CREATEDB CREATEROLE CREATEUSER;`
+`ALTER USER dspace_user WITH CREATEDB CREATEROLE CREATEUSER;` ou `createuser --interactive -P fbn` no terminal normal logado como postgres

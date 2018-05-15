@@ -14,4 +14,4 @@ Dentro do terminal postgres:
 
 `ALTER USER dspace_user WITH SUPERUSER;`
 
-`ALTER USER dspace_user WITH CREATEDB CREATEROLE CREATEUSER;` ou `createuser --interactive -P fbn` no terminal normal logado como postgres
+`ALTER USER dspace_user WITH CREATEDB CREATEROLE CREATEUSER;` ou `createuser --interactive -P dspace_user` no terminal normal logado como postgres
